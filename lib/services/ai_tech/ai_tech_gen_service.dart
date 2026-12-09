@@ -424,7 +424,7 @@ Lerninhalt:
         FirebaseAI.googleAI(
           useLimitedUseAppCheckTokens: kUseLimitedUseAppCheckTokens,
         ).generativeModel(
-          model: 'gemini-3.1-flash-tts-preview',
+          model: 'gemini-3.8-flash-lite-tts',
           generationConfig: GenerationConfig(
             responseModalities: [ResponseModalities.audio],
             speechConfig: SpeechConfig(
